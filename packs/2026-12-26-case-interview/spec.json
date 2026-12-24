@@ -1,0 +1,133 @@
+{
+  "id": "2026-12-26-case-interview",
+  "date": "2026-12-26",
+  "title": "Handling a Tough Behavioral Interview Question",
+  "subtitle": "英文求职面试 · 如何得体回答「与客户/队友意见分歧」",
+  "category": "商业/职场",
+  "accent": "英美混搭",
+  "source_type": "保底精听包（双人面试模拟）",
+  "pause_sec": 0.45,
+  "rate": "+0%",
+  "context": "四大/咨询英文行为面试经典题：面试官（英音）追问候选人（美音）一次顶住压力坚持专业判断的经历。重点学习如何在开口前争取思考时间，以及用 STAR 结构自然串联。",
+  "key_expressions": [
+    {
+      "phrase": "push back on...",
+      "meaning": "对……提出反对意见/顶住压力据理力争",
+      "example": "Tell me about a time you had to push back on a client."
+    },
+    {
+      "phrase": "structure my thoughts for a second",
+      "meaning": "花一秒钟理顺思路（极其自然的缓冲句）",
+      "example": "That's a great question—let me structure my thoughts for a second."
+    },
+    {
+      "phrase": "walk through the rationale",
+      "meaning": "讲清楚背后的逻辑与依据",
+      "example": "Instead of arguing, I walked them through the underlying rationale."
+    },
+    {
+      "phrase": "meet halfway / reach alignment",
+      "meaning": "达成共识/找到折中方案",
+      "example": "Once they saw the numbers, we reached alignment pretty quickly."
+    }
+  ],
+  "speaking_prompts": [
+    {
+      "question": "Now it's your turn: Tell me about a time you disagreed with a teammate or supervisor. What did you do?",
+      "hint": "先用缓冲句开场，再按 S/T(1句) → A(2句具体动作) → R(1句结果) 控制在 60 秒内。"
+    },
+    {
+      "question": "Practice saying the opening transition smoothly 3 times without pausing awkwardly.",
+      "hint": "“That's a great question—let me structure my thoughts for a second. One situation that comes to mind is...”"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "Sonia",
+      "role": "Interviewer",
+      "en": "Thanks for walking me through your internship. Now, could you tell me about a time you had to push back on a client or a senior teammate?",
+      "zh": "谢谢你带我过了一遍实习经历。接下来，能分享一次你不得不对客户或资深队友提出反对意见的经历吗？",
+      "linking": "walking me through / push back on → push-ba-kon",
+      "vocab": [
+        "push back on",
+        "senior teammate"
+      ]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Candidate",
+      "en": "That's a great question—let me structure my thoughts for a second. One situation that comes to mind is from my summer audit internship.",
+      "zh": "这是个很好的问题——容我花一秒理一下思路。我立刻想到的一个场景是去年暑期审计实习。",
+      "linking": "structure my thoughts / comes to mind → come-sto-mind",
+      "vocab": [
+        "structure my thoughts",
+        "comes to mind"
+      ]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Candidate",
+      "en": "The client's finance team wanted to classify a long-term software customization fee as an immediate one-off expense.",
+      "zh": "客户的财务团队想把一笔长期软件定制费直接确认为当期一次性费用。",
+      "linking": "wanted to → wanna / one-off → wa-noff",
+      "vocab": [
+        "classify",
+        "one-off expense"
+      ]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Candidate",
+      "en": "On paper, their argument sounded convenient, but the contract terms clearly showed multi-year deliverables.",
+      "zh": "表面上看他们的理由很省事，但合同条款明确显示这是跨年度交付的。",
+      "linking": "On paper / sounded convenient",
+      "vocab": [
+        "On paper",
+        "deliverables"
+      ]
+    },
+    {
+      "speaker": "Sonia",
+      "role": "Interviewer",
+      "en": "And how did you handle that without making the conversation defensive?",
+      "zh": "那你是怎么处理这件事，同时不让对话陷入防御对立的？",
+      "linking": "how did you → how-dju / without making",
+      "vocab": [
+        "defensive"
+      ]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Candidate",
+      "en": "Instead of saying they were wrong, I prepared a side-by-side comparison of the contract clauses and the accounting standard.",
+      "zh": "我没有直接说他们错了，而是做了一份合同条款与会计准则的并列对照表。",
+      "linking": "Instead of → Instea-dof / side-by-side",
+      "vocab": [
+        "side-by-side comparison",
+        "clauses"
+      ]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Candidate",
+      "en": "I walked them through the rationale step by step, and once they saw the impact on next year's margin, we reached alignment quickly.",
+      "zh": "我一步步带他们过了背后的逻辑，他们一看到对明年利润率的影响，我们很快就达成了共识。",
+      "linking": "step by step / reached alignment → reach-talignment",
+      "vocab": [
+        "rationale",
+        "reach alignment"
+      ]
+    },
+    {
+      "speaker": "Sonia",
+      "role": "Interviewer",
+      "en": "That's a very grounded approach—leading with evidence always takes the emotion out of a tough conversation.",
+      "zh": "这是非常扎实的处理方式——用证据开路总能把棘手对话里的情绪剥离出去。",
+      "linking": "takes the emotion out → takes-the-emotion-out",
+      "vocab": [
+        "grounded",
+        "lead with evidence"
+      ]
+    }
+  ]
+}

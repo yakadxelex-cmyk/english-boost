@@ -1,0 +1,138 @@
+{
+  "id": "2026-12-25-ai-workflow",
+  "date": "2026-12-25",
+  "title": "Why 'Good Enough' Habits Beat Perfect Systems",
+  "subtitle": "科技与效率播客 · 为什么轻量可持续的习惯胜过完美计划",
+  "category": "科技/生活",
+  "accent": "美音播客",
+  "source_type": "保底精听包（单人播客独白）",
+  "duration": 43.06,
+  "audio": "packs/2026-12-25-ai-workflow/audio.mp3",
+  "context": "一档轻松的个人成长与效率播客片段，讨论为什么大多数人设定了宏大计划却在两周内放弃，以及如何用「低摩擦闭环」坚持下来。适合练习观点陈述与举例过渡。",
+  "key_expressions": [
+    {
+      "phrase": "fall off the wagon",
+      "meaning": "半途而废、中断原本的习惯",
+      "example": "Most people build an elaborate routine and fall off the wagon within ten days."
+    },
+    {
+      "phrase": "take the grunt work off your plate",
+      "meaning": "把繁琐重复的杂活从你手里接过去",
+      "example": "A simple tool can take the repetitive grunt work off your plate."
+    },
+    {
+      "phrase": "lower the friction",
+      "meaning": "降低启动阻力/摩擦力",
+      "example": "The secret isn't willpower—it's lowering the friction to start."
+    },
+    {
+      "phrase": "compound over time",
+      "meaning": "随时间产生复利效应",
+      "example": "Twenty messy minutes every day will compound faster than a rare three-hour sprint."
+    }
+  ],
+  "speaking_prompts": [
+    {
+      "question": "Do you agree that lowering friction matters more than willpower? Share one habit you want to build this year.",
+      "hint": "结构：表态（I couldn't agree more / Honestly...）+ 自己的一个例子 + 打算怎么降低阻力。"
+    },
+    {
+      "question": "How do you currently use AI tools to take repetitive work off your plate?",
+      "hint": "尽量用具体动词：summarize, draft, organize, double-check。"
+    }
+  ],
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "Host",
+      "en": "Every January, we spend hours designing the ultimate productivity system, only to abandon it by mid-February.",
+      "zh": "每年一月，我们都会花好几个小时设计终极效率系统，结果二月中旬就彻底弃坑了。",
+      "linking": "spend hours → spen-dours / abandon it → abando-nit",
+      "vocab": [
+        "ultimate",
+        "abandon"
+      ],
+      "start": 0.0,
+      "end": 6.6
+    },
+    {
+      "index": 2,
+      "speaker": "Host",
+      "en": "The problem usually isn't a lack of motivation. It's that our daily bar is simply set too high.",
+      "zh": "问题通常不在于缺乏动力，而在于我们把每天的起步门槛设得太高了。",
+      "linking": "lack of → la-kof / set too high → se-too-high",
+      "vocab": [
+        "daily bar",
+        "set too high"
+      ],
+      "start": 7.02,
+      "end": 12.9
+    },
+    {
+      "index": 3,
+      "speaker": "Host",
+      "en": "When a habit requires an hour of uninterrupted focus, one busy Tuesday is enough to make you fall off the wagon.",
+      "zh": "当一个习惯需要整整一小时不受打扰的专注时，只要赶上一个忙碌的周二，就足以让你断档。",
+      "linking": "an hour of → a-nou-rof / fall off → fal-loff",
+      "vocab": [
+        "uninterrupted",
+        "fall off the wagon"
+      ],
+      "start": 13.32,
+      "end": 19.82
+    },
+    {
+      "index": 4,
+      "speaker": "Host",
+      "en": "That's why I've switched to what I call a 'minimum viable routine'—something I can still finish on my worst days.",
+      "zh": "所以我现在改成了我称之为「最小可行日常」的做法——哪怕在状态最差的日子里也能做完。",
+      "linking": "what I call → wha-dai-call / worst days → wors-days",
+      "vocab": [
+        "minimum viable",
+        "on my worst days"
+      ],
+      "start": 20.24,
+      "end": 26.2
+    },
+    {
+      "index": 5,
+      "speaker": "Host",
+      "en": "And here's where modern tools actually shine: they take the repetitive grunt work off your plate.",
+      "zh": "而现代工具真正发光的地方就在这里：它们能把重复繁琐的准备工作从你手里接过去。",
+      "linking": "here's where / off your plate → of-your-plate",
+      "vocab": [
+        "grunt work",
+        "off your plate"
+      ],
+      "start": 26.62,
+      "end": 31.7
+    },
+    {
+      "index": 6,
+      "speaker": "Host",
+      "en": "If your materials are already queued up and ready to go, you don't waste ten minutes deciding where to start.",
+      "zh": "如果你的材料已经排好队随时可用，你就不会白白浪费十分钟去纠结从哪开始。",
+      "linking": "queued up → queue-dup / ready to go",
+      "vocab": [
+        "queued up",
+        "ready to go"
+      ],
+      "start": 32.12,
+      "end": 37.79
+    },
+    {
+      "index": 7,
+      "speaker": "Host",
+      "en": "Lower the friction, show up for twenty minutes, and let consistency compound over time.",
+      "zh": "降低启动阻力，每天露面二十分钟，让坚持在时间里产生复利。",
+      "linking": "show up for → sho-wup-for / compound over → compoun-dover",
+      "vocab": [
+        "lower the friction",
+        "show up",
+        "compound"
+      ],
+      "start": 38.21,
+      "end": 43.06
+    }
+  ]
+}

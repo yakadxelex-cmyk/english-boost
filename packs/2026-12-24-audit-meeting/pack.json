@@ -1,0 +1,153 @@
+{
+  "id": "2026-12-24-audit-meeting",
+  "date": "2026-12-24",
+  "title": "Flagging a Revenue Cutoff Discrepancy",
+  "subtitle": "职场碰头会 · 向审计经理快速汇报年终收入截止性异常",
+  "category": "商业/职场",
+  "accent": "美音双人",
+  "source_type": "保底精听包（双人职场对话）",
+  "duration": 46.76,
+  "audio": "packs/2026-12-24-audit-meeting/audio.mp3",
+  "context": "年终审计外勤期间，Senior 向 Manager 汇报在检查 12 月最后一周发货单时发现的提前确认收入线索。重点练习职场简洁汇报与自然衔接词。",
+  "key_expressions": [
+    {
+      "phrase": "flag an issue",
+      "meaning": "标出/提醒注意一个问题",
+      "example": "I wanted to flag a potential cutoff issue before we sign off."
+    },
+    {
+      "phrase": "jump straight to the bottom line",
+      "meaning": "直奔核心结论",
+      "example": "Given the time constraint, let me jump straight to the bottom line."
+    },
+    {
+      "phrase": "something looks off with...",
+      "meaning": "……看起来有点不对劲（地道口语）",
+      "example": "Something looked off with three large shipments booked on December 30th."
+    },
+    {
+      "phrase": "walk me through...",
+      "meaning": "带我过一遍……",
+      "example": "Can you walk me through the supporting documents you pulled?"
+    }
+  ],
+  "speaking_prompts": [
+    {
+      "question": "Imagine you are the auditor. In 45–60 seconds, explain what discrepancy you found and what next step you propose.",
+      "hint": "试着用上：flag an issue / something looked off / walk you through / follow up with the client。"
+    },
+    {
+      "question": "Have you ever spotted a mistake in a group project or data sheet? How did you bring it up?",
+      "hint": "按「背景 → 怎么发现的 → 怎么沟通解决」三句话讲清，不追求复杂长难句。"
+    }
+  ],
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "Auditor",
+      "en": "Hey Andrew, do you have two minutes? I wanted to flag a potential revenue cutoff issue before we wrap up fieldwork.",
+      "zh": "嗨 Andrew，你现在有两分钟吗？在结束外勤前，我想先提一个潜在的收入截止性问题。",
+      "linking": "wanted to → wanna / wrap up → wra-pup",
+      "vocab": [
+        "flag an issue",
+        "cutoff",
+        "wrap up",
+        "fieldwork"
+      ],
+      "start": 0.0,
+      "end": 7.03
+    },
+    {
+      "index": 2,
+      "speaker": "Manager",
+      "en": "Sure, go ahead. Give me the bottom line first—how big is the exposure?",
+      "zh": "可以，你说吧。先说核心结论——涉及金额有多大？",
+      "linking": "go ahead → go-wahead / bottom line",
+      "vocab": [
+        "bottom line",
+        "exposure"
+      ],
+      "start": 7.45,
+      "end": 12.59
+    },
+    {
+      "index": 3,
+      "speaker": "Auditor",
+      "en": "It's roughly two point four million dollars across three shipments booked on December thirtieth.",
+      "zh": "大概 240 万美元，分布在 12 月 30 日入账的三笔发货里。",
+      "linking": "roughly two point four / booked on → book-ton",
+      "vocab": [
+        "roughly",
+        "booked on"
+      ],
+      "start": 13.01,
+      "end": 18.41
+    },
+    {
+      "index": 4,
+      "speaker": "Auditor",
+      "en": "Something looked off when I matched the invoices against the warehouse dispatch logs.",
+      "zh": "我把发票和仓库发运台账核对时，发现有点不对劲。",
+      "linking": "looked off → look-toff / matched the → match-the",
+      "vocab": [
+        "look off",
+        "dispatch logs"
+      ],
+      "start": 18.83,
+      "end": 23.58
+    },
+    {
+      "index": 5,
+      "speaker": "Manager",
+      "en": "Got it. Did the goods actually leave the warehouse before midnight on the thirty-first?",
+      "zh": "明白了。那货物在 31 号零点前到底有没有真正出库？",
+      "linking": "Got it → Go-dit / leave the",
+      "vocab": [
+        "Got it",
+        "before midnight"
+      ],
+      "start": 24.0,
+      "end": 28.87
+    },
+    {
+      "index": 6,
+      "speaker": "Auditor",
+      "en": "Not according to the carrier receipts. The trucking company didn't pick them up until January second.",
+      "zh": "按承运商回单来看并没有。物流公司直到 1 月 2 号才来提货。",
+      "linking": "according to → accordin-to / pick them up → pick-em-up",
+      "vocab": [
+        "carrier receipts",
+        "pick up"
+      ],
+      "start": 29.29,
+      "end": 35.51
+    },
+    {
+      "index": 7,
+      "speaker": "Manager",
+      "en": "Good catch. Let's pull the shipping terms to check when control transfers, and then I'll loop in the controller.",
+      "zh": "抓得好。我们把发运条款调出来确认控制权转移时点，然后我把财务总监拉进沟通。",
+      "linking": "Good catch / pull the / loop in → loo-pin",
+      "vocab": [
+        "Good catch",
+        "control transfers",
+        "loop in"
+      ],
+      "start": 35.93,
+      "end": 41.74
+    },
+    {
+      "index": 8,
+      "speaker": "Auditor",
+      "en": "Sounds like a plan. I'll send over a quick summary table right after this.",
+      "zh": "就这么办。我回头马上发你一份简明汇总表。",
+      "linking": "Sounds like a → Sound-sli-ka / send over → sen-dover",
+      "vocab": [
+        "Sounds like a plan",
+        "send over"
+      ],
+      "start": 42.16,
+      "end": 46.76
+    }
+  ]
+}
