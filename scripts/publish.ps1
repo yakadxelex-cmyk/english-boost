@@ -45,5 +45,15 @@ if (-not $Message) {
 & $git commit -m $Message
 
 Write-Host "[3/3] 推送到 GitHub Pages ..." -ForegroundColor Cyan
-& $git push -u origin main
+$proxyEnable = (Get-ItemProperty -Path 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Internet Settings' -ErrorAction SilentlyContinue).ProxyEnable
+$proxyServer = (Get-ItemProperty -Path 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Internet Settings' -ErrorAction SilentlyContinue).ProxyServer
+if ($proxyEnable -eq 1 -and $proxyServer) {
+    $pUrl = if ($proxyServer -match '^https?://') { $proxyServer } else { "http://$proxyServer" }
+    & $git -c "http.proxy=$pUrl" -c "https.proxy=$pUrl" push -u origin main
+} else {
+    & $git push -u origin main
+}
+if ($LASTEXITCODE -ne 0) {
+    throw "git push 失败（请检查网络连接或切换代理节点后重试）。"
+}
 Write-Host "`n推送完成！约 15–30 秒后在手机刷新 GitHub Pages 网址即可看到最新内容。" -ForegroundColor Green
