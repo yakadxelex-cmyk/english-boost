@@ -588,6 +588,48 @@
       border-radius: 6px;
     }
 
+    .chunk-pill {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--primary);
+      color: #fff;
+      padding: 2px 9px;
+      border-radius: 999px;
+      margin-right: 6px;
+    }
+
+    .video-card {
+      padding: 18px 22px;
+      background: linear-gradient(135deg, #f1f7f6 0%, #ffffff 100%);
+      border: 1.5px solid #b9d4d2;
+    }
+
+    .video-card-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .video-meta {
+      flex: 1;
+      min-width: 220px;
+    }
+
+    .video-meta h3 {
+      margin: 0 0 4px;
+      font-size: 16px;
+      color: var(--primary);
+    }
+
+    .video-meta p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
     /* Key expressions */
     .expr-grid {
       display: grid;
@@ -832,6 +874,7 @@
           </div>
           <div class="filter-row" id="categoryFilter">
             <button class="chip active" data-cat="全部">全部</button>
+            <button class="chip" data-cat="影视词块">影视词块</button>
             <button class="chip" data-cat="商业/职场">商业/职场</button>
             <button class="chip" data-cat="科技/生活">科技/生活</button>
           </div>
@@ -846,9 +889,20 @@
             <p class="hero-subtitle" id="packSubtitle"></p>
             <div class="context-box" id="packContext"></div>
             <div class="steps-bar" id="stepsBar">
-              <label class="step-check"><input type="checkbox" data-step="blind" /> ① 盲听抓大意（3m）</label>
-              <label class="step-check"><input type="checkbox" data-step="shadow" /> ② 分句精听跟读（7m）</label>
-              <label class="step-check"><input type="checkbox" data-step="speak" /> ③ 口语输出/批改（10–15m）</label>
+              <label class="step-check"><input type="checkbox" data-step="blind" /> <span id="step1Text">① 盲听抓大意（3m）</span></label>
+              <label class="step-check"><input type="checkbox" data-step="shadow" /> <span id="step2Text">② 分句精听跟读（7m）</span></label>
+              <label class="step-check"><input type="checkbox" data-step="speak" /> <span id="step3Text">③ 口语输出/批改（10–15m）</span></label>
+            </div>
+          </div>
+
+          <!-- 原片无字幕巩固卡片（影视词块包专属，自动显隐） -->
+          <div class="card video-card" id="videoCard" style="display:none;">
+            <div class="video-card-inner">
+              <div class="video-meta">
+                <h3 id="videoTitle">🎬 原片无字幕巩固</h3>
+                <p id="videoTip"></p>
+              </div>
+              <a class="btn primary" id="videoLink" href="#" target="_blank" rel="noopener noreferrer">▶ 去原片无字幕验收</a>
             </div>
           </div>
 
@@ -888,8 +942,8 @@
           <!-- 分句脚本 -->
           <div class="card section-card">
             <div class="section-title">
-              <h3>分句精听与连读拆解</h3>
-              <span class="section-tip">点击任意一句跳转播放 · 盲听阶段可先切「盲听」模式</span>
+              <h3 id="linesSectionTitle">分句精听与连读拆解</h3>
+              <span class="section-tip" id="linesSectionTip">点击任意一句跳转播放 · 盲听阶段可先切「盲听」模式</span>
             </div>
             <div class="lines-list" id="linesList"></div>
           </div>
@@ -897,7 +951,7 @@
           <!-- 本包地道表达 -->
           <div class="card section-card">
             <div class="section-title">
-              <h3>本包核心地道表达</h3>
+              <h3 id="exprSectionTitle">本包核心地道表达</h3>
               <span class="section-tip">跟读时重点模仿重音与节奏</span>
             </div>
             <div class="expr-grid" id="exprGrid"></div>
@@ -906,8 +960,8 @@
           <!-- 口语输出与录音自听 -->
           <div class="card section-card">
             <div class="section-title">
-              <h3>口语输出与录音对比</h3>
-              <span class="section-tip">先录 1 分钟自听，再发录音或转写给 Antigravity 逐句升级</span>
+              <h3 id="speakingSectionTitle">口语输出与录音对比</h3>
+              <span class="section-tip" id="speakingSectionTip">先录 1 分钟自听，再发录音或转写给 Antigravity 逐句升级</span>
             </div>
             <div class="prompt-list" id="promptList"></div>
 
@@ -1095,7 +1149,44 @@
         document.getElementById("packSubtitle").textContent = currentPack.subtitle || "";
         document.getElementById("packContext").textContent = currentPack.context || "";
 
-        // Steps checkboxes
+        // Steps checkboxes & mode-specific labels
+        const isChunkMode = currentPack.mode === "chunk-preload";
+        document.getElementById("step1Text").textContent = isChunkMode
+          ? "① 极简句听觉轰炸（10m，不翻中文秒懂）"
+          : "① 盲听抓大意（3m）";
+        document.getElementById("step2Text").textContent = isChunkMode
+          ? "② 原片无字幕验收巩固（5m）"
+          : "② 分句精听跟读（7m）";
+        document.getElementById("step3Text").textContent = isChunkMode
+          ? "③ 挑 1–2 个词块微模仿/微造句（3–5m）"
+          : "③ 口语输出/批改（10–15m）";
+
+        document.getElementById("linesSectionTitle").textContent = isChunkMode
+          ? "Step 1 · 障碍词块极简例句（反复听至免翻译秒懂）"
+          : "分句精听与连读拆解";
+        document.getElementById("linesSectionTip").textContent = isChunkMode
+          ? "建议开启「盲听 + 单句循环」，听到声音直接反应画面后再切下一句"
+          : "点击任意一句跳转播放 · 盲听阶段可先切「盲听」模式";
+        document.getElementById("exprSectionTitle").textContent = isChunkMode
+          ? "本片段核心词块速查卡"
+          : "本包核心地道表达";
+        document.getElementById("speakingSectionTitle").textContent = isChunkMode
+          ? "Step 3 · 零压力微输出（10 秒模仿或造 1 句）"
+          : "口语输出与录音对比";
+        document.getElementById("speakingSectionTip").textContent = isChunkMode
+          ? "不用硬憋长段落！挑最顺嘴的 1–2 个词块，直接模仿演员或套日常说 1 句大白话"
+          : "先录 1 分钟自听，再发录音或转写给 Antigravity 逐句升级";
+
+        const videoCard = document.getElementById("videoCard");
+        if (currentPack.video_clip && currentPack.video_clip.url) {
+          videoCard.style.display = "block";
+          document.getElementById("videoTitle").textContent = "🎬 Step 2 · " + (currentPack.video_clip.title || "原片无字幕巩固");
+          document.getElementById("videoTip").textContent = currentPack.video_clip.tip || "点开视频后关闭中文字幕（CC），直接验证刚才练熟的词块。";
+          document.getElementById("videoLink").href = currentPack.video_clip.url;
+        } else {
+          videoCard.style.display = "none";
+        }
+
         const pSteps = state.steps[id] || {};
         document.querySelectorAll("#stepsBar .step-check").forEach(label => {
           const cb = label.querySelector("input");
@@ -1143,10 +1234,11 @@
             }
           }
 
+          const chunkHtml = line.chunk ? `<span class="chunk-pill">${line.chunk}</span>` : "";
           item.innerHTML = `
             <div class="line-head">
               <div>
-                <span class="line-speaker">#${line.index} ${line.speaker || ""}</span>
+                ${chunkHtml}<span class="line-speaker">#${line.index} ${line.speaker || ""}</span>
                 <span class="line-time">${fmtTime(line.start)} – ${fmtTime(line.end)}</span>
               </div>
               <button class="mini-btn" data-loop-idx="${idx}" title="从本句开始播放">▶ 听这句</button>

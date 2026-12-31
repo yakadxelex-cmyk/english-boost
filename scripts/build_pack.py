@@ -101,6 +101,7 @@ async def build_tts_pack(spec_path: Path) -> Path:
             timed_lines.append({
                 "index": idx + 1,
                 "speaker": line.get("role", speaker),
+                "chunk": line.get("chunk", ""),
                 "en": line["en"],
                 "zh": line.get("zh", ""),
                 "linking": line.get("linking", ""),
@@ -131,6 +132,7 @@ async def build_tts_pack(spec_path: Path) -> Path:
     pack_data = {
         "id": pack_id,
         "date": spec["date"],
+        "mode": spec.get("mode", "dialogue"),
         "title": spec["title"],
         "subtitle": spec.get("subtitle", ""),
         "category": spec.get("category", "商业/职场"),
@@ -139,6 +141,7 @@ async def build_tts_pack(spec_path: Path) -> Path:
         "duration": total_dur,
         "audio": f"packs/{pack_id}/audio.mp3",
         "context": spec.get("context", ""),
+        "video_clip": spec.get("video_clip", None),
         "key_expressions": spec.get("key_expressions", []),
         "speaking_prompts": spec.get("speaking_prompts", []),
         "lines": timed_lines,
