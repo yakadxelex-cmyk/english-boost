@@ -54,12 +54,12 @@ async def synth_line(text: str, voice: str, out_path: Path, rate: str = "+0%", r
     for attempt in range(1, retries + 1):
         try:
             comm = edge_tts.Communicate(text=text, voice=voice, rate=rate)
-            await comm.save(str(out_path))
+            await asyncio.wait_for(comm.save(str(out_path)), timeout=25)
             return
         except Exception as err:
             last_err = err
             if attempt < retries:
-                await asyncio.sleep(1.2 * attempt)
+                await asyncio.sleep(1.0 * attempt)
     raise last_err
 
 
@@ -85,15 +85,24 @@ async def build_tts_pack(spec_path: Path) -> Path:
             str(silence_mp3),
         ])
 
+        sem = asyncio.Semaphore(5)
+
+        async def _synth_idx(idx: int, line: dict) -> Path:
+            seg_path = tmp_dir / f"seg_{idx:03d}.mp3"
+            speaker = line.get("speaker", default_voice)
+            voice_id = VOICE_MAP.get(speaker, speaker if "-" in speaker else VOICE_MAP["Andrew"])
+            async with sem:
+                await synth_line(line["en"], voice_id, seg_path, rate=rate)
+            return seg_path
+
+        seg_paths = await asyncio.gather(*[_synth_idx(i, l) for i, l in enumerate(lines)])
+
         concat_entries: list[str] = []
         timed_lines: list[dict] = []
         cursor = 0.0
 
-        for idx, line in enumerate(lines):
-            seg_path = tmp_dir / f"seg_{idx:03d}.mp3"
+        for idx, (line, seg_path) in enumerate(zip(lines, seg_paths)):
             speaker = line.get("speaker", default_voice)
-            voice_id = VOICE_MAP.get(speaker, speaker if "-" in speaker else VOICE_MAP["Andrew"])
-            await synth_line(line["en"], voice_id, seg_path, rate=rate)
             dur = probe_duration(seg_path)
 
             start_t = round(cursor, 2)

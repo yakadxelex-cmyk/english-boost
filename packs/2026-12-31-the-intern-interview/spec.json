@@ -2,188 +2,422 @@
   "id": "2026-12-31-the-intern-interview",
   "date": "2026-12-31",
   "mode": "chunk-preload",
-  "title": "The Intern (2015) · 70 岁实习生面试名场面词块预热",
-  "subtitle": "7 个超高频日常词块 × 极简大白话例句听觉轰炸 → 原片无字幕验收",
+  "title": "The Intern (2015) · 5 分钟词块情景对话预热",
+  "subtitle": "两位好友咖啡馆聊日常与面试 · 自然融入 7 个核心词块（各复现 2–3 次）→ 原片无字幕验收",
   "category": "影视词块",
   "accent": "美音双人",
-  "source_type": "影视词块预热包（《实习生 The Intern》）",
-  "pause_sec": 0.5,
+  "source_type": "5 分钟影视词块情景对话（《实习生 The Intern》）",
+  "pause_sec": 0.35,
   "rate": "+0%",
-  "context": "选自 2015 年经典职场轻喜剧《实习生》（罗伯特·德尼罗 × 安妮·海瑟薇）：年轻面试官照本宣科问 70 岁的 Ben「你 10 年后想成为什么样的人？」，全程充满高频日常口语词块。先用下方 14 句极简例句把 7 个词块听到「不用脑内翻中文就能秒懂」，再去点原片无字幕验收！",
+  "context": "情景设定：周五傍晚，好友 Ava 和 Andrew 在咖啡馆碰面，从点单、约下周见面聊到最近的一场奇葩面试，再聊到各自的工作近况。整段约 5 分钟的自然对话里，把《实习生》面试名场面的 7 个核心词块（take your time / doesn't work for you / scratch that / move on / it's your call / way overqualified / nail it）分别在不同语境下自然复现了 2–3 次。像听播客故事一样听熟后，再点原片无字幕验收！",
   "video_clip": {
     "title": "《实习生 The Intern》Ben 面试名场面（原片无中文字幕）",
     "url": "https://www.youtube.com/watch?v=OU00Gw23XY8",
     "source": "YouTube · The Intern (2015) Interview Scene",
-    "tip": "先在下方把 7 个词块的极简例句反复听熟，做到不经翻译直接明白意思，再点右边按钮去看原片（请关闭 YouTube 字幕 CC，感受排雷后直接听懂原声的爽感）。"
+    "tip": "先把下面这段 5 分钟情景对话听顺耳，做到听到那 7 个词块直接反应画面、不用脑内翻中文，再点右边按钮去原片（关闭字幕 CC）直接验收！"
   },
   "key_expressions": [
     {
       "phrase": "scratch that",
-      "meaning": "算了、划掉那个、当我没说（口语极其常用）",
-      "example": "Should we just scratch that one and move on?"
+      "meaning": "算了、划掉那个、当我没说",
+      "example": "Let's meet Tuesday—actually, scratch that, make it Thursday."
     },
     {
       "phrase": "it's your call",
       "meaning": "你说了算、由你拍板决定",
-      "example": "It's your call, Justin."
+      "example": "Window seat or the quiet corner? It's your call."
     },
     {
       "phrase": "doesn't work for you",
       "meaning": "不适合你、对你行不通/不方便",
-      "example": "That question just doesn't work for you, does it?"
+      "example": "If seven doesn't work for you, we can push it to eight."
     },
     {
       "phrase": "nail it",
       "meaning": "漂亮搞定、发挥得完美无缺",
-      "example": "You nailed it, Ben. Congrats."
+      "example": "Honestly, he walked in and completely nailed it."
     },
     {
       "phrase": "way overqualified",
       "meaning": "资历远远超出要求（大材小用）",
-      "example": "You're actually, like, way overqualified."
+      "example": "Everyone thought he was way overqualified for an intern role."
     },
     {
       "phrase": "take your time / move on",
       "meaning": "别着急慢慢来 / 跳到下一个、翻篇",
-      "example": "Take your time... Should we just move on?"
+      "example": "Take your time with the menu. / Time to move on."
     }
   ],
   "speaking_prompts": [
     {
-      "question": "零压力微模仿（10 秒）：挑原片里最帅的一句直接模仿语气说一遍——比如 “It's your call.” 或 “Scratch that, let's move on.”",
-      "hint": "不需要自己组织长段落！只练把这两个短语说得像母语者一样轻松自然。"
+      "question": "零压力微模仿（10 秒）：从刚才的 5 分钟对话或原片里，挑 1–2 句你觉得最顺嘴的台词（比如 “Actually, scratch that.” 或 “It's totally your call.”）模仿语气说两遍。",
+      "hint": "不需要总结整段对话！只把这 1–2 个词块的节奏说自然就行。"
     },
     {
-      "question": "10 秒微造句：从今天 7 个词块里任选 1–2 个，套进你今天真实的生活里说 1 句大白话（比如和朋友约饭改时间用 scratch that / doesn't work for me）。",
-      "hint": "哪怕只有 6 个词的一句短话，能脱口而出就是胜利。"
+      "question": "10 秒微造句：想象朋友约你周末见面，试着用 doesn't work for me + scratch that 或 it's your call 说 1–2 句大白话。",
+      "hint": "例如：Saturday morning doesn't work for me. Let's do Sunday—it's your call where we eat."
     }
   ],
   "lines": [
     {
       "speaker": "Ava",
-      "role": "例句 A",
+      "role": "Ava",
+      "chunk": "",
+      "en": "Hey Andrew, sorry I'm a few minutes late. Traffic downtown was a total mess today.",
+      "zh": "嗨 Andrew，抱歉晚了几分钟。今天市中心堵得一塌糊涂。",
+      "linking": "few minutes late / total mess",
+      "vocab": ["a total mess"]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Andrew",
       "chunk": "take your time",
-      "en": "Take your time. There's no rush.",
-      "zh": "慢慢来，不着急。",
-      "linking": "Take your → Ta-kyour / There's no",
-      "vocab": ["no rush"]
+      "en": "No worries at all, Ava. Take your time and catch your breath. I just got here myself.",
+      "zh": "完全没事，Ava。慢慢来喘口气，我自己也是刚到。",
+      "linking": "Take your → Ta-kyour / catch your",
+      "vocab": ["No worries", "catch your breath"]
+    },
+    {
+      "speaker": "Ava",
+      "role": "Ava",
+      "chunk": "",
+      "en": "Thanks. Let me grab a quick look at the menu. Everything here smells amazing.",
+      "zh": "谢啦。我快速看一眼菜单。这儿闻起来什么都好香。",
+      "linking": "look at → loo-kat",
+      "vocab": ["grab a quick look"]
     },
     {
       "speaker": "Andrew",
-      "role": "例句 B",
+      "role": "Andrew",
+      "chunk": "it's your call",
+      "en": "Seriously, take your time. And if you want to split a pastry or just stick to coffee, it's your call.",
+      "zh": "真的别急，慢慢挑。你想合点一份甜点还是光喝咖啡，你说了算。",
+      "linking": "stick to / it's your call",
+      "vocab": ["split a pastry", "stick to"]
+    },
+    {
+      "speaker": "Ava",
+      "role": "Ava",
+      "chunk": "",
+      "en": "An iced latte sounds perfect right now. My brain has been running nonstop since eight this morning.",
+      "zh": "现在来杯冰拿铁太完美了。我脑子从今早八点就一直高速运转没停过。",
+      "linking": "sounds perfect / since eight → sin-ceight",
+      "vocab": ["nonstop"]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Andrew",
+      "chunk": "",
+      "en": "Same here. Friday afternoon always feels like a marathon. By the way, did you check our schedule for next week's study group?",
+      "zh": "我也一样。周五下午总像跑马拉松。对了，你看了咱们下周学习小组的日程吗？",
+      "linking": "feels like a → feel-sli-ka / By the way",
+      "vocab": ["Same here", "marathon"]
+    },
+    {
+      "speaker": "Ava",
+      "role": "Ava",
+      "chunk": "doesn't work for you",
+      "en": "Oh right! I was thinking Tuesday night around seven. Or if Tuesday doesn't work for you, we can easily push it to Wednesday.",
+      "zh": "哦对！我本来想周二晚上七点左右。或者如果周二你不方便，咱们随时可以往后挪到周三。",
+      "linking": "work for → work-fer / push it → pu-shit",
+      "vocab": ["push it to"]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Andrew",
+      "chunk": "scratch that",
+      "en": "Tuesday is actually great for me—wait, scratch that. I just remembered I have a dentist appointment at six thirty.",
+      "zh": "周二我其实挺空的——等等，当我没说。我刚想起来我六点半约了看牙。",
+      "linking": "scratch that → scra-that / appointment at",
+      "vocab": ["dentist appointment"]
+    },
+    {
+      "speaker": "Ava",
+      "role": "Ava",
+      "chunk": "",
+      "en": "Good thing you caught that now. So Wednesday evening at seven?",
+      "zh": "幸好你现在想起来了。那周三晚上七点？",
+      "linking": "Good thing / caught that",
+      "vocab": ["Good thing"]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Andrew",
+      "chunk": "doesn't work for you",
+      "en": "Wednesday works for me. What about Thursday, just in case Wednesday doesn't work for you later?",
+      "zh": "周三我没问题。周四呢，万一你到时候周三临时不方便的话？",
+      "linking": "just in case → jus-tin-case",
+      "vocab": ["works for me", "just in case"]
+    },
+    {
+      "speaker": "Ava",
+      "role": "Ava",
+      "chunk": "it's your call",
+      "en": "Both Wednesday and Thursday are wide open on my calendar, so it's totally your call. Just text me the morning of.",
+      "zh": "我日历上周三周四都完全空着，所以完全由你定。当天早上给我发条消息就行。",
+      "linking": "wide open → wi-dopen / morning of",
+      "vocab": ["wide open", "the morning of"]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Andrew",
+      "chunk": "move on",
+      "en": "Awesome, let's lock in Wednesday for now and move on to the fun stuff. You won't believe the interview I sat in on yesterday.",
+      "zh": "太棒了，那就先定周三，咱们聊点好玩的。你绝对想不到我昨天旁听了一场什么面试。",
+      "linking": "lock in → lo-ckin / move on → moo-von",
+      "vocab": ["lock in", "sit in on"]
+    },
+    {
+      "speaker": "Ava",
+      "role": "Ava",
+      "chunk": "",
+      "en": "Ooh, tell me everything. Was it for that summer intern spot on your team?",
+      "zh": "哦，快细说。是你们组那个暑期实习生岗位吗？",
+      "linking": "tell me / spot on → spo-ton",
+      "vocab": ["spot (=position)"]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Andrew",
+      "chunk": "way overqualified",
+      "en": "Yeah, an entry-level intern role. And the guy who walked in was like fifty-five years old—he used to run an entire regional office. He was way overqualified.",
+      "zh": "对，一个初级实习生岗。结果走进来一位大概五十五岁的大叔——他以前管过整个大区办公室。他资历简直远远超标了。",
+      "linking": "walked in → walk-tin / used to → use-to",
+      "vocab": ["entry-level", "regional office"]
+    },
+    {
+      "speaker": "Ava",
+      "role": "Ava",
+      "chunk": "",
+      "en": "Wait, for real? Why on earth would someone with that much experience apply to be an intern?",
+      "zh": "等等，真的假的？经验这么丰富的人怎么会来申请当实习生啊？",
+      "linking": "for real / Why on earth",
+      "vocab": ["for real", "Why on earth"]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Andrew",
+      "chunk": "",
+      "en": "He retired early, got bored sitting at home, and wanted to learn how younger teams use modern software. Honestly, his attitude was super refreshing.",
+      "zh": "他提前退休了，在家待得无聊，想学学年轻团队怎么用现代软件。说实话，他的心态特别让人耳目一新。",
+      "linking": "sitting at → sittin-gat / super refreshing",
+      "vocab": ["retire early", "refreshing"]
+    },
+    {
+      "speaker": "Ava",
+      "role": "Ava",
+      "chunk": "",
+      "en": "That actually sounds awesome. How did your manager handle the interview? I bet the standard script felt awkward.",
+      "zh": "听起来其实超酷的。你们经理怎么主持的面试？我猜平时那套标准问题问起来肯定很尴尬。",
+      "linking": "How did → How-did / felt awkward → fel-tawkward",
+      "vocab": ["I bet", "standard script"]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Andrew",
       "chunk": "take your time",
-      "en": "Take your time and read it carefully.",
-      "zh": "别急，仔细看一遍。",
-      "linking": "read it → rea-dit",
-      "vocab": ["carefully"]
+      "en": "Oh, it was hilarious. One of the junior recruiters didn't even look up from his sheet. He goes, 'Now, take your time with this one—where do you see yourself in ten years?'",
+      "zh": "哦，简直笑死我了。有个年轻面试官连表都没抬头看，直接来了一句：‘这个问题别着急慢慢想——你十年后想成为什么样的人？’",
+      "linking": "look up → loo-kup / where do you → where-dju",
+      "vocab": ["hilarious", "He goes (=He says)"]
     },
     {
       "speaker": "Ava",
-      "role": "例句 A",
+      "role": "Ava",
+      "chunk": "",
+      "en": "No way! He actually asked a retired executive where he sees himself in ten years?",
+      "zh": "不会吧！他真问一个退休高管十年后想干嘛？",
+      "linking": "No way / asked a → ask-ta",
+      "vocab": ["No way"]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Andrew",
+      "chunk": "",
+      "en": "Right?! And the guy didn't even blink. He just smiled calmly and said, 'When I'm sixty-five? Hopefully still drinking good coffee.'",
+      "zh": "是吧？！而且大叔眼皮都没眨一下，淡定一笑说：‘等我六十五岁的时候？希望还在喝着好咖啡吧。’",
+      "linking": "didn't even → didn-teven",
+      "vocab": ["didn't even blink", "calmly"]
+    },
+    {
+      "speaker": "Ava",
+      "role": "Ava",
+      "chunk": "",
+      "en": "Haha, I love that guy already. What did the recruiter say after that?",
+      "zh": "哈哈，我已经开始喜欢这位大叔了。面试官后来怎么接的？",
+      "linking": "love that / after that",
+      "vocab": ["already"]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Andrew",
       "chunk": "doesn't work for you",
-      "en": "If Friday doesn't work for you, let's do Monday.",
-      "zh": "如果周五你不方便，咱们改周一吧。",
-      "linking": "work for → work-fer / let's do",
-      "vocab": ["let's do Monday"]
-    },
-    {
-      "speaker": "Andrew",
-      "role": "例句 B",
-      "chunk": "doesn't work for you",
-      "en": "That plan just doesn't work for me.",
-      "zh": "那个方案实在不适合我。",
-      "linking": "just doesn't → jus-doesn't",
-      "vocab": ["work for me"]
+      "en": "The recruiter froze for two seconds, turned bright red, and said, 'Wait... that question really doesn't work for you, does it?'",
+      "zh": "面试官愣了两秒，脸刷地红了，说：‘等等……这个问题确实不太适合你，对吧？’",
+      "linking": "froze for / does it → doe-zit",
+      "vocab": ["froze", "turned bright red"]
     },
     {
       "speaker": "Ava",
-      "role": "例句 A",
+      "role": "Ava",
+      "chunk": "",
+      "en": "Oh man, I would have melted into the floor. How did they recover from that?",
+      "zh": "天呐，换我早就尴尬得钻地缝了。他们后来怎么圆过去的？",
+      "linking": "would have → woulda / recover from",
+      "vocab": ["melt into the floor", "recover from"]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Andrew",
       "chunk": "scratch that",
-      "en": "Let's meet at five—actually, scratch that, make it six.",
-      "zh": "咱们五点见——算了当我没说，改六点吧。",
-      "linking": "meet at → mee-dat / make it → ma-kit",
-      "vocab": ["scratch that", "make it six"]
+      "en": "The recruiter laughed at himself and said, 'You know what, let's just scratch that one and move on.'",
+      "zh": "面试官自己也笑场了，说：‘要不这样，咱们把这道题划掉，直接往下走吧。’",
+      "linking": "laughed at → laugh-tat / move on → moo-von",
+      "vocab": ["You know what"]
+    },
+    {
+      "speaker": "Ava",
+      "role": "Ava",
+      "chunk": "move on",
+      "en": "Smart save! Honestly, when something gets awkward, the best thing to do is just own it and move on.",
+      "zh": "救场救得漂亮！说实话，气氛尴尬的时候，最好的办法就是大方认下来然后赶紧翻篇。",
+      "linking": "own it → ow-nit / move on → moo-von",
+      "vocab": ["Smart save", "own it"]
     },
     {
       "speaker": "Andrew",
-      "role": "例句 B",
+      "role": "Andrew",
+      "chunk": "nail it",
+      "en": "Totally. And after that icebreaker, the whole room relaxed. The guy answered every real case question with zero stress—he completely nailed it.",
+      "zh": "完全同意。那个小插曲一破冰，整个屋子都放松下来了。大叔回答每个真实案例题都游刃有余——发挥得太漂亮了。",
+      "linking": "after that / nailed it → nail-dit",
+      "vocab": ["icebreaker", "zero stress"]
+    },
+    {
+      "speaker": "Ava",
+      "role": "Ava",
+      "chunk": "way overqualified",
+      "en": "Wait, so did you guys actually hire him, even though he's way overqualified?",
+      "zh": "等等，那就算他资历远远超标，你们最后还是录用他了？",
+      "linking": "even though / way overqualified",
+      "vocab": ["even though"]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Andrew",
+      "chunk": "",
+      "en": "We sent him the offer this morning! My manager said having someone calm and grounded around is a huge plus for the team.",
+      "zh": "今天早上就发 offer 了！我们经理说，团队里有这么一位沉稳踏实的人绝对是超大加分项。",
+      "linking": "sent him → sen-tim / huge plus",
+      "vocab": ["grounded", "a huge plus"]
+    },
+    {
+      "speaker": "Ava",
+      "role": "Ava",
+      "chunk": "",
+      "en": "That's kind of inspiring, honestly. It makes me feel way less stressed about my own presentation next Monday.",
+      "zh": "说真的还挺鼓舞人的。听完我都觉得下周一自己的汇报没那么大压力了。",
+      "linking": "kind of → kinda / less stressed",
+      "vocab": ["inspiring"]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Andrew",
+      "chunk": "nail it",
+      "en": "Oh right, your big client deck! How's the prep going? I have zero doubt you're going to nail it.",
+      "zh": "哦对，你的那个大客户汇报！准备得怎么样了？我一点都不怀疑你肯定能漂亮拿下。",
+      "linking": "going to → gonna / nail it → nail-dit",
+      "vocab": ["client deck", "zero doubt"]
+    },
+    {
+      "speaker": "Ava",
+      "role": "Ava",
+      "chunk": "",
+      "en": "Thanks, I hope so. Earlier this week I kept overthinking every single slide and worrying about tiny typos.",
+      "zh": "借你吉言。这周早些时候我老是每一页 PPT 都想太多，担心有一点点小错别字。",
+      "linking": "kept overthinking / tiny typos",
+      "vocab": ["overthink", "typos"]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Andrew",
+      "chunk": "move on",
+      "en": "Yeah, perfectionism is a trap. Once the main numbers and story are solid, you just have to stop tweaking and move on.",
+      "zh": "是啊，完美主义是个陷阱。只要核心数据和逻辑站得住脚，就得停手别再死抠细节，直接往下推进。",
+      "linking": "have to → hafta / move on → moo-von",
+      "vocab": ["perfectionism", "tweaking"]
+    },
+    {
+      "speaker": "Ava",
+      "role": "Ava",
+      "chunk": "take your time",
+      "en": "That's exactly what my mentor told me too. She said, 'Take your time explaining the main takeaway, and don't rush through the conclusion.'",
+      "zh": "我导师也跟我说了同样的话。她说：‘讲核心结论的时候放慢脚步别急，千万别匆匆带过结尾。’",
+      "linking": "Take your → Ta-kyour / rush through",
+      "vocab": ["mentor", "main takeaway"]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Andrew",
+      "chunk": "",
+      "en": "Solid advice. Hey, if you want to do a quick five-minute dry run over the weekend, I'm happy to listen and give feedback.",
+      "zh": "很实在的建议。嘿，如果你周末想花五分钟快速演练一遍，我很乐意当听众给你提提意见。",
+      "linking": "want to → wanna / dry run",
+      "vocab": ["Solid advice", "dry run"]
+    },
+    {
+      "speaker": "Ava",
+      "role": "Ava",
+      "chunk": "",
+      "en": "Wait, would you really? That would take so much pressure off me.",
+      "zh": "真的吗？那可帮我卸掉太大一块压力了。",
+      "linking": "would you → wou-dju / pressure off",
+      "vocab": ["take pressure off"]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Andrew",
+      "chunk": "it's your call",
+      "en": "Of course. Saturday afternoon or Sunday morning—it's your call. We can just hop on a quick voice call.",
+      "zh": "当然啦。周六下午还是周日上午，你说了算。咱们直接打个语音电话过一遍就行。",
+      "linking": "hop on a → ho-po-na",
+      "vocab": ["hop on a call"]
+    },
+    {
+      "speaker": "Ava",
+      "role": "Ava",
+      "chunk": "nail it",
+      "en": "You're the best, Andrew. With a dry run first, I actually feel like I might nail it on Monday.",
+      "zh": "你太靠谱了 Andrew。先演练一遍的话，我真觉得周一说不定能稳稳拿下。",
+      "linking": "feel like / nail it → nail-dit",
+      "vocab": ["You're the best"]
+    },
+    {
+      "speaker": "Andrew",
+      "role": "Andrew",
+      "chunk": "",
+      "en": "You've got this. Anyway, I'm starving—are you up for grabbing a quick dinner after we finish our coffee?",
+      "zh": "你肯定行。不说工作了，我快饿扁了——喝完咖啡要不要顺便吃个简餐？",
+      "linking": "You've got this / up for",
+      "vocab": ["starving", "be up for"]
+    },
+    {
+      "speaker": "Ava",
+      "role": "Ava",
       "chunk": "scratch that",
-      "en": "Should we just scratch that idea and try something else?",
-      "zh": "要不咱们把那个点子划掉，换个别的试试？",
-      "linking": "scratch that → scra-that / something else → somethin-gelse",
-      "vocab": ["scratch that idea"]
-    },
-    {
-      "speaker": "Ava",
-      "role": "例句 A",
-      "chunk": "move on",
-      "en": "Let's move on to the next question.",
-      "zh": "我们继续下一个问题吧。",
-      "linking": "move on → moo-von",
-      "vocab": ["move on to"]
+      "en": "Yes! Let's try that new taco place across the street—actually, scratch that, it's freezing outside. How about hot ramen next door?",
+      "zh": "好呀！咱们去试试街对面新开的那家塔可店——算了当我没说，外面冻死了。隔壁吃碗热拉面怎么样？",
+      "linking": "across the / scratch that → scra-that",
+      "vocab": ["freezing", "next door"]
     },
     {
       "speaker": "Andrew",
-      "role": "例句 B",
-      "chunk": "move on",
-      "en": "It's over. Time to move on.",
-      "zh": "已经过去了，该翻篇了。",
-      "linking": "It's over → It-sover / move on → moo-von",
-      "vocab": ["It's over"]
-    },
-    {
-      "speaker": "Ava",
-      "role": "例句 A",
-      "chunk": "it's your call",
-      "en": "Coffee or tea? It's your call.",
-      "zh": "喝咖啡还是喝茶？你说了算。",
-      "linking": "It's your → It-syour",
-      "vocab": ["your call"]
-    },
-    {
-      "speaker": "Andrew",
-      "role": "例句 B",
-      "chunk": "it's your call",
-      "en": "We can stay or leave—it's totally your call.",
-      "zh": "留下来还是走，完全由你定。",
-      "linking": "stay or → stay-yor",
-      "vocab": ["totally your call"]
-    },
-    {
-      "speaker": "Ava",
-      "role": "例句 A",
-      "chunk": "way overqualified",
-      "en": "He's way overqualified for an entry-level job.",
-      "zh": "让他做初级岗位，资历实在大材小用了。",
-      "linking": "for an → fo-ran",
-      "vocab": ["way (=very)", "entry-level"]
-    },
-    {
-      "speaker": "Andrew",
-      "role": "例句 B",
-      "chunk": "way overqualified",
-      "en": "Honestly, you're way overqualified for this role.",
-      "zh": "说实话，你干这个岗位太屈才了。",
-      "linking": "you're way / for this",
-      "vocab": ["Honestly", "role"]
-    },
-    {
-      "speaker": "Ava",
-      "role": "例句 A",
-      "chunk": "nail it",
-      "en": "You nailed it! That talk was awesome.",
-      "zh": "你搞得太漂亮了！刚才那场发言超棒。",
-      "linking": "nailed it → nail-dit",
-      "vocab": ["nailed it", "awesome"]
-    },
-    {
-      "speaker": "Andrew",
-      "role": "例句 B",
-      "chunk": "nail it",
-      "en": "Don't worry, you're going to nail this interview.",
-      "zh": "别担心，这场面试你肯定稳稳拿下。",
-      "linking": "going to → gonna",
-      "vocab": ["nail this interview"]
+      "role": "Andrew",
+      "chunk": "",
+      "en": "Hot ramen on a cold Friday night? Now you're talking. Let's finish up and head over.",
+      "zh": "大冷天的周五晚上来碗热拉面？这才像话嘛。喝完咱们就过去。",
+      "linking": "finish up → fini-shup / head over → hea-dover",
+      "vocab": ["Now you're talking", "head over"]
     }
   ]
 }

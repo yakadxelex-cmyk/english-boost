@@ -588,6 +588,14 @@
       border-radius: 6px;
     }
 
+    .chunk-highlight {
+      background: #fef3c7;
+      color: #92400e;
+      padding: 0 4px;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+
     .chunk-pill {
       display: inline-block;
       font-size: 12px;
@@ -1152,20 +1160,20 @@
         // Steps checkboxes & mode-specific labels
         const isChunkMode = currentPack.mode === "chunk-preload";
         document.getElementById("step1Text").textContent = isChunkMode
-          ? "① 极简句听觉轰炸（10m，不翻中文秒懂）"
+          ? "① 听 5 分钟情景对话（自然吸收词块）"
           : "① 盲听抓大意（3m）";
         document.getElementById("step2Text").textContent = isChunkMode
           ? "② 原片无字幕验收巩固（5m）"
           : "② 分句精听跟读（7m）";
         document.getElementById("step3Text").textContent = isChunkMode
-          ? "③ 挑 1–2 个词块微模仿/微造句（3–5m）"
+          ? "③ 挑 1–2 个词块微模仿/微造句（3m）"
           : "③ 口语输出/批改（10–15m）";
 
         document.getElementById("linesSectionTitle").textContent = isChunkMode
-          ? "Step 1 · 障碍词块极简例句（反复听至免翻译秒懂）"
+          ? "Step 1 · 5 分钟词块情景对话（先盲听故事，再核对词块）"
           : "分句精听与连读拆解";
         document.getElementById("linesSectionTip").textContent = isChunkMode
-          ? "建议开启「盲听 + 单句循环」，听到声音直接反应画面后再切下一句"
+          ? "目标词块在对话里会自然复现 2–3 次；卡壳句点击即可单句循环"
           : "点击任意一句跳转播放 · 盲听阶段可先切「盲听」模式";
         document.getElementById("exprSectionTitle").textContent = isChunkMode
           ? "本片段核心词块速查卡"
@@ -1218,7 +1226,12 @@
           if (subtitleMode === "blind") {
             bodyHtml = `<div class="line-blind">（盲听模式：点击播放此句，听懂后再切换至「仅英文」核对）</div>`;
           } else {
-            bodyHtml += `<div class="line-en">${line.en}</div>`;
+            let renderedEn = line.en;
+            if (line.chunk) {
+              const escaped = line.chunk.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+              renderedEn = renderedEn.replace(new RegExp(`(${escaped})`, "ig"), '<span class="chunk-highlight">$1</span>');
+            }
+            bodyHtml += `<div class="line-en">${renderedEn}</div>`;
             if (subtitleMode === "both" && line.zh) {
               bodyHtml += `<div class="line-zh">${line.zh}</div>`;
             }
