@@ -145,5 +145,67 @@
       "start": 51.58,
       "end": 58.61
     }
+  ],
+  "quiz": [
+    {
+      "line_index": 1,
+      "prompt": "盲听这句：面试官让候选人分享一次「不得不对客户提出反对意见」的经历，用了哪个词块？",
+      "options": [
+        "fight back with",
+        "push back on",
+        "argue against",
+        "say no to"
+      ],
+      "answer": 1,
+      "explain": "原句：...a time you had to push back on a client or a senior teammate?"
+    },
+    {
+      "line_index": 2,
+      "prompt": "盲听这句：候选人为了争取 1 秒思考时间，说了哪句极其自然的缓冲语？",
+      "options": [
+        "let me think how to say",
+        "let me structure my thoughts for a second",
+        "give me one minute to prepare",
+        "let me organize my words"
+      ],
+      "answer": 1,
+      "explain": "原句：That's a great question—let me structure my thoughts for a second."
+    },
+    {
+      "line_index": 4,
+      "prompt": "盲听这句：「表面上看他们的理由很省事」，原声开头两个词是？",
+      "options": [
+        "In theory",
+        "On surface",
+        "On paper",
+        "By look"
+      ],
+      "answer": 2,
+      "explain": "原句：On paper, their argument sounded convenient..."
+    },
+    {
+      "line_index": 7,
+      "prompt": "盲听这句：他们看到对明年利润率的影响后，「我们很快就达成了共识」，原声是？",
+      "options": [
+        "reached alignment quickly",
+        "got same idea fast",
+        "agreed together soon",
+        "made a deal quickly"
+      ],
+      "answer": 0,
+      "explain": "原句：...we reached alignment quickly."
+    },
+    {
+      "line_index": 8,
+      "prompt": "盲听这句：面试官称赞「用证据开路总能把棘手对话里的情绪剥离出去」，原声用了？",
+      "options": [
+        "leading with evidence",
+        "showing the proof",
+        "bringing hard data",
+        "talking with facts"
+      ],
+      "answer": 0,
+      "explain": "原句：leading with evidence always takes the emotion out of a tough conversation."
+    }
   ]
 }

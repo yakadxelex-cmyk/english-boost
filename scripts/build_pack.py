@@ -152,6 +152,7 @@ async def build_tts_pack(spec_path: Path) -> Path:
         "context": spec.get("context", ""),
         "video_clip": spec.get("video_clip", None),
         "key_expressions": spec.get("key_expressions", []),
+        "quiz": spec.get("quiz", []),
         "speaking_prompts": spec.get("speaking_prompts", []),
         "lines": timed_lines,
     }

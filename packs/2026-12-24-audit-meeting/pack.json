@@ -149,5 +149,67 @@
       "start": 42.16,
       "end": 46.76
     }
+  ],
+  "quiz": [
+    {
+      "line_index": 1,
+      "prompt": "盲听这句：审计员想在结束外勤前「标出一个潜在的收入截止性问题」，原声动词是？",
+      "options": [
+        "point out",
+        "flag",
+        "report",
+        "raise"
+      ],
+      "answer": 1,
+      "explain": "原句：I wanted to flag a potential revenue cutoff issue before we wrap up fieldwork."
+    },
+    {
+      "line_index": 2,
+      "prompt": "盲听这句：经理说「先说核心结论——涉及金额有多大？」，原声怎么说「核心结论」？",
+      "options": [
+        "key point",
+        "main result",
+        "bottom line",
+        "final number"
+      ],
+      "answer": 2,
+      "explain": "原句：Give me the bottom line first—how big is the exposure?"
+    },
+    {
+      "line_index": 4,
+      "prompt": "盲听这句：核对发票和发运台账时「发现有点不对劲」，原声极其口语的说法是？",
+      "options": [
+        "Something looked off",
+        "Something seemed wrong",
+        "Something felt strange",
+        "Something went bad"
+      ],
+      "answer": 0,
+      "explain": "原句：Something looked off when I matched the invoices against the warehouse dispatch logs."
+    },
+    {
+      "line_index": 7,
+      "prompt": "盲听这句：经理夸「抓得好」并说「然后我把财务总监拉进沟通」，对应的两个短语是？",
+      "options": [
+        "Nice job / call in",
+        "Good catch / loop in",
+        "Great find / bring in",
+        "Well done / pull in"
+      ],
+      "answer": 1,
+      "explain": "原句：Good catch. ... and then I'll loop in the controller."
+    },
+    {
+      "line_index": 8,
+      "prompt": "盲听这句：审计员干脆答应「就这么办」，原声是？",
+      "options": [
+        "Okay I will do it",
+        "Sounds like a plan",
+        "That is a good idea",
+        "Sure no problem"
+      ],
+      "answer": 1,
+      "explain": "原句：Sounds like a plan. I'll send over a quick summary table right after this."
+    }
   ]
 }

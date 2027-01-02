@@ -134,5 +134,67 @@
       "start": 38.21,
       "end": 43.06
     }
+  ],
+  "quiz": [
+    {
+      "line_index": 2,
+      "prompt": "盲听这句：主播说问题不在缺乏动力，而在于「我们把每天的起步门槛设得太高」，原声是？",
+      "options": [
+        "our daily goal is too big",
+        "our daily bar is simply set too high",
+        "our standard is too hard",
+        "our plan is too strict"
+      ],
+      "answer": 1,
+      "explain": "原句：It's that our daily bar is simply set too high."
+    },
+    {
+      "line_index": 3,
+      "prompt": "盲听这句：一个忙碌的周二就足以让你「半途而废/断档」，主播用了哪个地道短语？",
+      "options": [
+        "drop the ball",
+        "give up early",
+        "fall off the wagon",
+        "lose the track"
+      ],
+      "answer": 2,
+      "explain": "原句：...one busy Tuesday is enough to make you fall off the wagon."
+    },
+    {
+      "line_index": 5,
+      "prompt": "盲听这句：现代工具「把重复繁琐的杂活从你手里接过去」，原声是？",
+      "options": [
+        "take the repetitive grunt work off your plate",
+        "remove boring jobs from your hand",
+        "finish easy tasks for your day",
+        "cut down dirty work on your desk"
+      ],
+      "answer": 0,
+      "explain": "原句：they take the repetitive grunt work off your plate."
+    },
+    {
+      "line_index": 6,
+      "prompt": "盲听这句：「如果你的材料已经排好队随时可用」，原声用了？",
+      "options": [
+        "lined up and waiting",
+        "queued up and ready to go",
+        "packed up and set to run",
+        "sorted out and good to start"
+      ],
+      "answer": 1,
+      "explain": "原句：If your materials are already queued up and ready to go..."
+    },
+    {
+      "line_index": 7,
+      "prompt": "盲听这句：结尾金句「降低启动阻力，让坚持随时间产生复利」，对应的两个动词短语是？",
+      "options": [
+        "cut the cost / grow over time",
+        "lower the friction / compound over time",
+        "drop the wall / build up fast",
+        "ease the start / double over time"
+      ],
+      "answer": 1,
+      "explain": "原句：Lower the friction, show up for twenty minutes, and let consistency compound over time."
+    }
   ]
 }

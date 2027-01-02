@@ -131,6 +131,282 @@
       padding: 6px 12px;
       border-radius: 999px;
       font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.15s;
+    }
+
+    .stats-pill:hover {
+      border-color: var(--primary);
+    }
+
+    /* Rank badges & Blind-listening Quiz */
+    .rank-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+    }
+    .rank-S { background: linear-gradient(135deg, #f59e0b, #d97706); color: #fff; box-shadow: 0 1px 4px rgba(217, 119, 6, 0.35); }
+    .rank-A { background: var(--success); color: #fff; }
+    .rank-B { background: var(--accent-soft); color: var(--accent); border: 1px solid #f2c99b; }
+
+    .quiz-progress-bar {
+      height: 8px;
+      background: var(--bg);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 14px;
+      border: 1px solid var(--border);
+    }
+    .quiz-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #2a7a4b, #34a853);
+      transition: width 0.25s ease;
+    }
+
+    .quiz-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .quiz-item {
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      background: var(--surface-soft);
+      transition: all 0.2s ease;
+    }
+    .quiz-item.correct {
+      border-color: #2a7a4b;
+      background: #edf9f1;
+      box-shadow: 0 2px 8px rgba(42, 122, 75, 0.08);
+    }
+    .quiz-item.wrong {
+      border-color: #d97c72;
+      background: #fdf4f3;
+    }
+
+    .quiz-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .quiz-qnum {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .quiz-status-tag {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .quiz-status-tag.pass { background: #2a7a4b; color: #fff; }
+    .quiz-status-tag.fail { background: #c0392b; color: #fff; }
+
+    .quiz-prompt {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    .quiz-options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 8px;
+    }
+
+    .quiz-opt {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 9px 12px;
+      border-radius: 9px;
+      font-size: 13.5px;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .quiz-opt:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+    .quiz-opt:disabled { cursor: default; }
+    .quiz-opt.opt-correct {
+      background: #2a7a4b;
+      border-color: #2a7a4b;
+      color: #fff;
+    }
+    .quiz-opt.opt-wrong {
+      background: #fdecea;
+      border-color: #c0392b;
+      color: #c0392b;
+    }
+
+    .quiz-explain {
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1px dashed rgba(0,0,0,0.1);
+      font-size: 12.5px;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .quiz-result {
+      margin-top: 16px;
+      border-radius: 14px;
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      border: 2px solid var(--success);
+      background: linear-gradient(135deg, #e8f7ee 0%, #ffffff 100%);
+    }
+    .quiz-result.rank-S-box {
+      border-color: #d97706;
+      background: linear-gradient(135deg, #fffbeb 0%, #ecfdf5 100%);
+    }
+
+    .rank-big {
+      width: 58px;
+      height: 58px;
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      font-size: 30px;
+      font-weight: 900;
+      color: #fff;
+      flex-shrink: 0;
+    }
+
+    /* Achievements & Heatmap view */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .kpi-card {
+      padding: 16px 18px;
+    }
+    .kpi-num {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1.2;
+    }
+    .kpi-label {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .heatmap-card {
+      padding: 18px 22px;
+      margin-bottom: 18px;
+    }
+    .heatmap-grid {
+      display: grid;
+      grid-template-columns: repeat(14, 1fr);
+      gap: 6px;
+      margin-top: 12px;
+    }
+    .heat-cell {
+      aspect-ratio: 1;
+      border-radius: 6px;
+      background: #eae8e1;
+      border: 1px solid #dfdcd2;
+      display: grid;
+      place-items: center;
+      font-size: 10px;
+      color: var(--text-muted);
+      user-select: none;
+    }
+    .heat-cell.active {
+      background: #2a7a4b;
+      border-color: #21613b;
+      color: #fff;
+      font-weight: 700;
+    }
+    .heat-cell.today {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+    }
+
+    .badge-wall {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+    }
+    .ach-card {
+      padding: 16px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      opacity: 0.62;
+      filter: grayscale(0.5);
+      transition: all 0.2s;
+    }
+    .ach-card.unlocked {
+      opacity: 1;
+      filter: none;
+      border-color: #9ed4b2;
+      background: linear-gradient(135deg, #f3fbf6 0%, #ffffff 100%);
+    }
+    .ach-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--bg);
+      display: grid;
+      place-items: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+    .ach-card.unlocked .ach-icon {
+      background: var(--success-soft);
+    }
+    .ach-title {
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+    .ach-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+    .ach-bar {
+      height: 5px;
+      background: var(--bg);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .ach-bar-fill {
+      height: 100%;
+      background: var(--success);
+      border-radius: 999px;
     }
 
     main {
@@ -862,12 +1138,13 @@
       </div>
 
       <nav class="nav-tabs" aria-label="主导航">
-        <button class="nav-tab active" data-view="studio">精听与跟读</button>
+        <button class="nav-tab active" data-view="studio">精听与验收</button>
         <button class="nav-tab" data-view="upgrades">表达升级本</button>
-        <button class="nav-tab" data-view="guide">使用手册</button>
+        <button class="nav-tab" data-view="achievements">成就与打卡</button>
+        <button class="nav-tab" data-view="guide">手册</button>
       </nav>
 
-      <div class="stats-pill" id="statsPill">已打卡 0 天 · 掌握 0 条表达</div>
+      <div class="stats-pill" id="statsPill" title="点击查看成就与打卡热力图">🔥 连击 0 天 · 🏆 0 个 S 级</div>
     </div>
   </header>
 
@@ -956,6 +1233,17 @@
             <div class="lines-list" id="linesList"></div>
           </div>
 
+          <!-- 盲听验收考（一片绿通关 + S/A/B 评级） -->
+          <div class="card section-card" id="quizCard" style="display:none;">
+            <div class="section-title">
+              <h3>🎯 盲听验收考（脱离英文字幕 · 冲 S 级通关）</h3>
+              <span class="section-tip" id="quizMetaTip">点播放听原声，选出听到的词块，全绿拿 S 级！</span>
+            </div>
+            <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="quizProgressFill"></div></div>
+            <div class="quiz-list" id="quizList"></div>
+            <div id="quizResultBox" style="display:none;"></div>
+          </div>
+
           <!-- 本包地道表达 -->
           <div class="card section-card">
             <div class="section-title">
@@ -1013,7 +1301,26 @@
       <div class="upgrade-grid" id="upgradeGrid"></div>
     </section>
 
-    <!-- 视图 3：使用手册 -->
+    <!-- 视图 3：成就与打卡 -->
+    <section id="view-achievements" class="view">
+      <div class="kpi-grid" id="kpiGrid"></div>
+      <div class="card heatmap-card">
+        <div class="section-title" style="margin-bottom:4px;">
+          <h3>📅 近 28 天学习打卡热力图</h3>
+          <span class="section-tip">每天完成盲听验收或点击打卡即点亮绿格</span>
+        </div>
+        <div class="heatmap-grid" id="heatmapGrid"></div>
+      </div>
+      <div class="card section-card">
+        <div class="section-title">
+          <h3>🏅 个人成就勋章墙</h3>
+          <span class="section-tip" id="achSummary">已解锁 0 / 8</span>
+        </div>
+        <div class="badge-wall" id="badgeWall"></div>
+      </div>
+    </section>
+
+    <!-- 视图 4：使用手册 -->
     <section id="view-guide" class="view">
       <div class="card guide-card">
         <h2>每日 20–30 分钟极简执行流</h2>
@@ -1051,12 +1358,84 @@
         steps: {},
         masteredUpgrades: {},
         drafts: {},
+        packRanks: {},
+        checkinDates: [],
+        unlockedAchievements: {},
+        hasSpoken: false,
         lastPackId: null
       }, loadState());
 
+      function todayStr() {
+        const d = new Date();
+        const y = d.getFullYear();
+        const m = String(d.getMonth() + 1).padStart(2, "0");
+        const day = String(d.getDate()).padStart(2, "0");
+        return `${y}-${m}-${day}`;
+      }
+
+      function recordCheckin() {
+        const t = todayStr();
+        if (!state.checkinDates.includes(t)) {
+          state.checkinDates.push(t);
+          state.checkinDates.sort();
+        }
+      }
+
+      function calcStreak() {
+        if (!state.checkinDates.length) return 0;
+        const set = new Set(state.checkinDates);
+        const cur = new Date();
+        let streak = 0;
+        const fmt = (dt) => `${dt.getFullYear()}-${String(dt.getMonth()+1).padStart(2,"0")}-${String(dt.getDate()).padStart(2,"0")}`;
+        if (!set.has(fmt(cur))) {
+          cur.setDate(cur.getDate() - 1);
+        }
+        while (set.has(fmt(cur))) {
+          streak++;
+          cur.setDate(cur.getDate() - 1);
+        }
+        return streak;
+      }
+
+      function getAchievementsList() {
+        const doneCount = Object.values(state.completedPacks).filter(Boolean).length;
+        const sCount = Object.values(state.packRanks).filter(r => r === "S").length;
+        const streak = calcStreak();
+        const masteredCount = Object.values(state.masteredUpgrades).filter(Boolean).length;
+        const moviePassed = DATA.packs.filter(p => p.category === "影视词块" && (state.packRanks[p.id] === "S" || state.packRanks[p.id] === "A")).length;
+        const totalDays = state.checkinDates.length;
+
+        return [
+          { id: "first_step", icon: "🎯", title: "首次破冰", desc: "完成第 1 次练习打卡或盲听验收", cur: Math.min(1, Math.max(doneCount, totalDays)), target: 1 },
+          { id: "first_s", icon: "👂", title: "脱离字幕", desc: "首次在盲听验收考拿到 S 级全绿通关", cur: Math.min(1, sCount), target: 1 },
+          { id: "movie_clear", icon: "🎬", title: "影视排雷手", desc: "以 A/S 级通关至少 1 期影视词块包", cur: Math.min(1, moviePassed), target: 1 },
+          { id: "streak_3", icon: "🔥", title: "三日连击", desc: "连续打卡达到 3 天", cur: Math.min(3, streak), target: 3 },
+          { id: "streak_7", icon: "⚡", title: "七日成习", desc: "连续打卡达到 7 天，习惯初步成型", cur: Math.min(7, streak), target: 7 },
+          { id: "s_collector", icon: "🏆", title: "S 级收割机", desc: "累计在 3 个不同练习包拿到 S 级", cur: Math.min(3, sCount), target: 3 },
+          { id: "first_speak", icon: "🎙", title: "勇敢开口", desc: "完成 1 次网页录音或写下口语微造句", cur: state.hasSpoken ? 1 : 0, target: 1 },
+          { id: "vocab_master", icon: "💎", title: "地道表达官", desc: "在表达升级本标记掌握 5 条表达", cur: Math.min(5, masteredCount), target: 5 }
+        ];
+      }
+
+      function checkNewAchievements() {
+        const list = getAchievementsList();
+        const newly = [];
+        list.forEach(a => {
+          if (a.cur >= a.target && !state.unlockedAchievements[a.id]) {
+            state.unlockedAchievements[a.id] = todayStr();
+            newly.push(a);
+          }
+        });
+        if (newly.length) {
+          showToast(`🏅 解锁成就：${newly[0].icon} ${newly[0].title}！`);
+        }
+      }
+
       function saveState() {
+        checkNewAchievements();
         localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
         renderStats();
+        renderAchievementsView();
       }
 
       function showToast(msg) {
@@ -1080,6 +1459,8 @@
       let subtitleMode = "both"; // blind | en | both
       let loopLine = false;
       let activeLineIdx = 0;
+      let quizStopAt = null;
+      let quizAnswers = {};
       let upgradeFilter = "all";
       let quizMode = false;
 
@@ -1092,20 +1473,76 @@
       const draftArea = document.getElementById("draftArea");
 
       // Navigation tabs
+      function switchView(viewName) {
+        document.querySelectorAll(".nav-tab").forEach(b => b.classList.toggle("active", b.dataset.view === viewName));
+        document.querySelectorAll(".view").forEach(v => v.classList.toggle("active", v.id === "view-" + viewName));
+        if (viewName === "achievements") renderAchievementsView();
+      }
       document.querySelectorAll(".nav-tab").forEach(btn => {
-        btn.addEventListener("click", () => {
-          document.querySelectorAll(".nav-tab").forEach(b => b.classList.remove("active"));
-          document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
-          btn.classList.add("active");
-          document.getElementById("view-" + btn.dataset.view).classList.add("active");
-        });
+        btn.addEventListener("click", () => switchView(btn.dataset.view));
       });
+      document.getElementById("statsPill").addEventListener("click", () => switchView("achievements"));
 
       function renderStats() {
-        const doneCount = Object.values(state.completedPacks).filter(Boolean).length;
+        const streak = calcStreak();
+        const sCount = Object.values(state.packRanks).filter(r => r === "S").length;
         const masteredCount = Object.values(state.masteredUpgrades).filter(Boolean).length;
         document.getElementById("statsPill").textContent =
-          `已打卡 ${doneCount} 天 · 掌握 ${masteredCount}/${DATA.upgrades.length} 条表达`;
+          `🔥 连击 ${streak} 天 · 🏆 ${sCount} 个 S 级 · 掌握 ${masteredCount}/${DATA.upgrades.length}`;
+      }
+
+      function renderAchievementsView() {
+        const kpiEl = document.getElementById("kpiGrid");
+        if (!kpiEl) return;
+        const streak = calcStreak();
+        const totalDays = state.checkinDates.length;
+        const sCount = Object.values(state.packRanks).filter(r => r === "S").length;
+        const masteredCount = Object.values(state.masteredUpgrades).filter(Boolean).length;
+
+        kpiEl.innerHTML = `
+          <div class="card kpi-card"><div class="kpi-num">🔥 ${streak}</div><div class="kpi-label">当前连续打卡（天）</div></div>
+          <div class="card kpi-card"><div class="kpi-num">${totalDays}</div><div class="kpi-label">累计打卡天数</div></div>
+          <div class="card kpi-card"><div class="kpi-num" style="color:#d97706;">🏆 ${sCount}</div><div class="kpi-label">盲听验收 S 级通关</div></div>
+          <div class="card kpi-card"><div class="kpi-num" style="color:var(--success);">${masteredCount}/${DATA.upgrades.length}</div><div class="kpi-label">已掌握地道表达</div></div>
+        `;
+
+        // 28-day heatmap
+        const hmEl = document.getElementById("heatmapGrid");
+        hmEl.innerHTML = "";
+        const checkedSet = new Set(state.checkinDates);
+        const today = todayStr();
+        for (let offset = 27; offset >= 0; offset--) {
+          const d = new Date();
+          d.setDate(d.getDate() - offset);
+          const ds = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+          const cell = document.createElement("div");
+          cell.className = "heat-cell" + (checkedSet.has(ds) ? " active" : "") + (ds === today ? " today" : "");
+          cell.title = ds + (checkedSet.has(ds) ? " · 已打卡" : " · 未打卡");
+          cell.textContent = d.getDate();
+          hmEl.appendChild(cell);
+        }
+
+        // Badge wall
+        const list = getAchievementsList();
+        const unlockedCount = list.filter(a => a.cur >= a.target || state.unlockedAchievements[a.id]).length;
+        document.getElementById("achSummary").textContent = `已解锁 ${unlockedCount} / ${list.length}`;
+        const wall = document.getElementById("badgeWall");
+        wall.innerHTML = "";
+        list.forEach(a => {
+          const isUnlocked = a.cur >= a.target || !!state.unlockedAchievements[a.id];
+          const pct = Math.min(100, Math.round((a.cur / a.target) * 100));
+          const card = document.createElement("div");
+          card.className = "card ach-card" + (isUnlocked ? " unlocked" : "");
+          card.innerHTML = `
+            <div class="ach-icon">${a.icon}</div>
+            <div style="flex:1;min-width:0;">
+              <div class="ach-title">${a.title} ${isUnlocked ? '<span class="done-dot" style="margin-left:4px;">已解锁</span>' : ''}</div>
+              <div class="ach-desc">${a.desc}</div>
+              <div class="ach-bar"><div class="ach-bar-fill" style="width:${isUnlocked ? 100 : pct}%"></div></div>
+            </div>
+          `;
+          wall.appendChild(card);
+        });
       }
 
       function renderPackList() {
@@ -1117,10 +1554,14 @@
           const btn = document.createElement("button");
           btn.className = "pack-item" + (currentPack && currentPack.id === p.id ? " active" : "");
           const isDone = !!state.completedPacks[p.id];
+          const rank = state.packRanks[p.id];
+          const badgeHtml = rank
+            ? `<span class="rank-badge rank-${rank}">${rank} 级</span>`
+            : (isDone ? '<span class="done-dot">已打卡</span>' : `<span>${fmtTime(p.duration)}</span>`);
           btn.innerHTML = `
             <div class="pack-meta">
               <span>${p.date} · ${p.category}</span>
-              ${isDone ? '<span class="done-dot">已打卡</span>' : `<span>${fmtTime(p.duration)}</span>`}
+              ${badgeHtml}
             </div>
             <div class="pack-title">${p.title}</div>
             <div class="pack-sub">${p.subtitle || ""}</div>
@@ -1205,11 +1646,158 @@
 
         // Draft
         draftArea.value = state.drafts[id] || "";
+        quizAnswers = {};
+        quizStopAt = null;
         updateCompleteButton();
         renderPackList();
         renderLines();
+        renderQuiz();
         renderExpressions();
         renderPrompts();
+      }
+
+      function playQuizClip(lineIndex) {
+        if (!currentPack) return;
+        const line = currentPack.lines.find(l => l.index === lineIndex) || currentPack.lines[lineIndex - 1];
+        if (!line) return;
+        quizStopAt = line.end;
+        audioEl.currentTime = line.start;
+        audioEl.play().catch(() => showToast("音频播放失败"));
+      }
+
+      function renderQuiz() {
+        const card = document.getElementById("quizCard");
+        const listEl = document.getElementById("quizList");
+        const resultEl = document.getElementById("quizResultBox");
+        const fillEl = document.getElementById("quizProgressFill");
+        const metaTip = document.getElementById("quizMetaTip");
+
+        const quiz = currentPack?.quiz || [];
+        if (!quiz.length) {
+          card.style.display = "none";
+          return;
+        }
+        card.style.display = "block";
+        listEl.innerHTML = "";
+
+        const answeredCount = Object.keys(quizAnswers).length;
+        const correctCount = Object.entries(quizAnswers).filter(([i, choice]) => quiz[Number(i)].answer === choice).length;
+        fillEl.style.width = `${Math.round((correctCount / quiz.length) * 100)}%`;
+        const bestRank = state.packRanks[currentPack.id];
+        metaTip.textContent = `已答对 ${correctCount}/${quiz.length} 题` + (bestRank ? ` · 本包最高：${bestRank} 级` : " · 全绿即获 S 级");
+
+        quiz.forEach((q, qIdx) => {
+          const picked = quizAnswers[qIdx];
+          const isAnswered = picked !== undefined;
+          const isCorrect = isAnswered && picked === q.answer;
+
+          const item = document.createElement("div");
+          item.className = "quiz-item" + (isAnswered ? (isCorrect ? " correct" : " wrong") : "");
+
+          const statusHtml = isAnswered
+            ? (isCorrect ? '<span class="quiz-status-tag pass">✓ PASS</span>' : '<span class="quiz-status-tag fail">✗ 听漏了</span>')
+            : "";
+
+          item.innerHTML = `
+            <div class="quiz-head">
+              <div style="display:flex;align-items:center;gap:8px;">
+                <span class="quiz-qnum">第 ${qIdx + 1} / ${quiz.length} 题</span>
+                <button class="btn" style="padding:4px 10px;font-size:12px;" data-play-line="${q.line_index}">🎧 播放本句原声（盲听）</button>
+              </div>
+              ${statusHtml}
+            </div>
+            <div class="quiz-prompt">${q.prompt}</div>
+            <div class="quiz-options"></div>
+          `;
+
+          item.querySelector("[data-play-line]").addEventListener("click", () => playQuizClip(q.line_index));
+
+          const optWrap = item.querySelector(".quiz-options");
+          q.options.forEach((optText, oIdx) => {
+            const btn = document.createElement("button");
+            btn.className = "quiz-opt";
+            btn.textContent = optText;
+            if (isAnswered) {
+              btn.disabled = true;
+              if (oIdx === q.answer) btn.classList.add("opt-correct");
+              else if (oIdx === picked) btn.classList.add("opt-wrong");
+            }
+            btn.addEventListener("click", () => {
+              quizAnswers[qIdx] = oIdx;
+              const nowAnswered = Object.keys(quizAnswers).length;
+              if (nowAnswered === quiz.length) {
+                finalizeQuiz(quiz);
+              }
+              renderQuiz();
+            });
+            optWrap.appendChild(btn);
+          });
+
+          if (isAnswered) {
+            const exp = document.createElement("div");
+            exp.className = "quiz-explain";
+            exp.innerHTML = `<span>${q.explain}</span><button class="mini-btn" data-jump-line="${q.line_index}">🔁 去精听这句</button>`;
+            exp.querySelector("[data-jump-line]").addEventListener("click", () => {
+              const targetIdx = currentPack.lines.findIndex(l => l.index === q.line_index);
+              if (targetIdx !== -1) {
+                quizStopAt = null;
+                loopLine = true;
+                loopLineBtn.textContent = "🔁 单句循环：开";
+                loopLineBtn.classList.add("active-toggle");
+                jumpToLine(targetIdx, true);
+                document.getElementById("linesList").scrollIntoView({ behavior: "smooth", block: "center" });
+              }
+            });
+            item.appendChild(exp);
+          }
+
+          listEl.appendChild(item);
+        });
+
+        if (answeredCount === quiz.length) {
+          const pct = Math.round((correctCount / quiz.length) * 100);
+          const rank = pct === 100 ? "S" : (pct >= 80 ? "A" : "B");
+          const rankBg = rank === "S" ? "linear-gradient(135deg,#f59e0b,#d97706)" : (rank === "A" ? "#2a7a4b" : "#c86d1f");
+          const msg = rank === "S"
+            ? "🏆 S 级全绿通关！耳朵已成功脱离英文字幕！"
+            : (rank === "A" ? "⭐ A 级通关！把错的那句单句循环 2 遍就能稳拿 S 级！" : "💪 B 级完成！先点错题听熟连读，再冲一次 S 级！");
+          resultEl.style.display = "block";
+          resultEl.innerHTML = `
+            <div class="quiz-result ${rank === "S" ? "rank-S-box" : ""}">
+              <div style="display:flex;align-items:center;gap:14px;">
+                <div class="rank-big" style="background:${rankBg};">${rank}</div>
+                <div>
+                  <div style="font-size:16px;font-weight:800;color:var(--text);">${msg}</div>
+                  <div style="font-size:13px;color:var(--text-muted);margin-top:2px;">本次盲听正确率：${correctCount}/${quiz.length}（${pct}%）· 已自动计入今日打卡</div>
+                </div>
+              </div>
+              <button class="btn primary" id="retryQuizBtn">🔄 再冲一次 S 级</button>
+            </div>
+          `;
+          document.getElementById("retryQuizBtn").addEventListener("click", () => {
+            quizAnswers = {};
+            renderQuiz();
+          });
+        } else {
+          resultEl.style.display = "none";
+        }
+      }
+
+      function finalizeQuiz(quiz) {
+        const correctCount = Object.entries(quizAnswers).filter(([i, choice]) => quiz[Number(i)].answer === choice).length;
+        const pct = Math.round((correctCount / quiz.length) * 100);
+        const rank = pct === 100 ? "S" : (pct >= 80 ? "A" : "B");
+        const order = { B: 1, A: 2, S: 3 };
+        const prev = state.packRanks[currentPack.id];
+        if (!prev || order[rank] > order[prev]) {
+          state.packRanks[currentPack.id] = rank;
+        }
+        state.completedPacks[currentPack.id] = true;
+        recordCheckin();
+        saveState();
+        updateCompleteButton();
+        renderPackList();
+        showToast(rank === "S" ? "🏆 恭喜拿到 S 级全绿通关！" : `✅ 盲听验收完成（${rank} 级），已自动打卡！`);
       }
 
       function renderLines() {
@@ -1351,6 +1939,12 @@
 
         if (!currentPack || !currentPack.lines.length) return;
 
+        if (quizStopAt !== null && t >= quizStopAt) {
+          audioEl.pause();
+          quizStopAt = null;
+          return;
+        }
+
         if (loopLine) {
           const cur = currentPack.lines[activeLineIdx];
           if (cur && t >= cur.end - 0.05) {
@@ -1420,6 +2014,7 @@
       draftArea.addEventListener("input", () => {
         if (!currentPack) return;
         state.drafts[currentPack.id] = draftArea.value;
+        if (draftArea.value.trim().length >= 8) state.hasSpoken = true;
         saveState();
       });
 
@@ -1438,10 +2033,11 @@
       document.getElementById("completePackBtn").addEventListener("click", () => {
         if (!currentPack) return;
         state.completedPacks[currentPack.id] = !state.completedPacks[currentPack.id];
+        if (state.completedPacks[currentPack.id]) recordCheckin();
         saveState();
         updateCompleteButton();
         renderPackList();
-        showToast(state.completedPacks[currentPack.id] ? "今日练习已打卡！" : "已取消本包打卡");
+        showToast(state.completedPacks[currentPack.id] ? "今日练习已打卡，热力图已点亮！" : "已取消本包打卡");
       });
 
       // Browser audio recorder
@@ -1482,6 +2078,8 @@
             recBtn.className = "btn primary";
             recStatus.textContent = "录音已完成，点击下方回放对比原声，或下载发给 AI 批改";
             recStatus.classList.remove("recording");
+            state.hasSpoken = true;
+            saveState();
           };
           mediaRecorder.start();
           recStart = Date.now();
@@ -1545,6 +2143,7 @@
             state.masteredUpgrades[item.id] = !state.masteredUpgrades[item.id];
             saveState();
             renderUpgrades();
+      renderAchievementsView();
           });
 
           grid.appendChild(card);
@@ -1557,6 +2156,7 @@
           chip.classList.add("active");
           upgradeFilter = chip.dataset.ufilter;
           renderUpgrades();
+      renderAchievementsView();
         });
       });
 
@@ -1565,6 +2165,7 @@
         e.target.textContent = quizMode ? "👁 自测模式：开（点卡片揭晓）" : "🙈 自测模式：关（遮住地道版）";
         e.target.classList.toggle("active-toggle", quizMode);
         renderUpgrades();
+      renderAchievementsView();
       });
 
       // Init
@@ -1575,6 +2176,7 @@
         document.getElementById("packTitle").textContent = "暂无练习包，请先运行 scripts/build_data.py";
       }
       renderUpgrades();
+      renderAchievementsView();
 
       // Register PWA Service Worker when served over http/https (GitHub Pages / localhost)
       if ("serviceWorker" in navigator && (location.protocol === "https:" || location.protocol === "http:")) {

@@ -1,4 +1,4 @@
-const CACHE_NAME = "english-boost-v1";
+const CACHE_NAME = "english-boost-v2";
 const CORE_ASSETS = [
   "./",
   "./index.html",

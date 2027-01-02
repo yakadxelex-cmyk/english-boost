@@ -604,5 +604,91 @@
       "start": 270.38,
       "end": 275.49
     }
+  ],
+  "quiz": [
+    {
+      "line_index": 2,
+      "prompt": "盲听这句：Andrew 让 Ava 慢慢来喘口气，他用了哪个高频词块？",
+      "options": [
+        "take your time",
+        "waste your time",
+        "run out of time",
+        "on time"
+      ],
+      "answer": 0,
+      "explain": "原句：Take your time and catch your breath.（慢慢来，喘口气。）"
+    },
+    {
+      "line_index": 7,
+      "prompt": "盲听这句：Ava 说「如果周二你不方便」，原声怎么表达「不方便/不适合你」？",
+      "options": [
+        "is not good for you",
+        "doesn't work for you",
+        "can't fit for you",
+        "won't match you"
+      ],
+      "answer": 1,
+      "explain": "原句：Or if Tuesday doesn't work for you, we can easily push it to Wednesday."
+    },
+    {
+      "line_index": 8,
+      "prompt": "盲听这句：Andrew 刚说完周二行，突然反悔说「等等，当我没说」，他用了哪个词块？",
+      "options": [
+        "drop that",
+        "forget it",
+        "scratch that",
+        "cancel that"
+      ],
+      "answer": 2,
+      "explain": "原句：Tuesday is actually great for me—wait, scratch that."
+    },
+    {
+      "line_index": 11,
+      "prompt": "盲听这句：Ava 说周三周四都空着，「完全由你定」，原声是？",
+      "options": [
+        "it's your decision",
+        "it's totally your call",
+        "it's up on you",
+        "it's your turn"
+      ],
+      "answer": 1,
+      "explain": "原句：Both Wednesday and Thursday are wide open on my calendar, so it's totally your call."
+    },
+    {
+      "line_index": 14,
+      "prompt": "盲听这句：Andrew 形容这位 55 岁大叔来面实习生「资历远远超标」，原声怎么说？",
+      "options": [
+        "way overqualified",
+        "too experienced",
+        "very high level",
+        "over educated"
+      ],
+      "answer": 0,
+      "explain": "原句：He was way overqualified.（way 在口语里极常用作「远远、非常」。）"
+    },
+    {
+      "line_index": 25,
+      "prompt": "盲听这句：Ava 说尴尬时最好的办法是「大方认下来然后赶紧翻篇」，她用了？",
+      "options": [
+        "pass by",
+        "move on",
+        "walk away",
+        "go ahead"
+      ],
+      "answer": 1,
+      "explain": "原句：...the best thing to do is just own it and move on."
+    },
+    {
+      "line_index": 26,
+      "prompt": "盲听这句：Andrew 夸大叔回答每个真实案例都「发挥得太漂亮了」，原声是？",
+      "options": [
+        "made it",
+        "did it well",
+        "completely nailed it",
+        "got it right"
+      ],
+      "answer": 2,
+      "explain": "原句：he completely nailed it.（连读听起来像 nail-dit。）"
+    }
   ]
 }
